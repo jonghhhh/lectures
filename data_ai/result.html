@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2022 언론수용자 조사 분석 리포트</title>
+<style>
+body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;display:flex;min-height:100vh;color:#18212b;background:#f4f6f8}
+nav{width:260px;background:#11202c;padding:18px 10px;flex-shrink:0;position:sticky;top:0;height:100vh;overflow-y:auto;box-sizing:border-box}
+nav h1{color:#fff;font-size:16px;margin:0 8px 4px}nav p{color:#9fb2c1;font-size:12px;margin:0 8px 12px}
+nav .g{color:#9fb2c1;font-size:11px;margin:14px 8px 4px;letter-spacing:.05em}
+nav a{display:block;color:#c9d6e0;padding:6px 10px;border-radius:6px;cursor:pointer;font-size:13.5px;text-decoration:none}
+nav a.on,nav a:hover{background:#0a6b8f;color:#fff}
+main{flex:1;padding:24px 32px;max-width:1000px}
+.q{color:#0a6b8f;font-weight:700;font-size:14px;margin:0}.m{color:#5b6876;font-size:13px;margin:2px 0 10px}
+h2{margin:4px 0 12px;font-size:22px}
+#chart{height:420px;background:#fff;border-radius:8px;border:1px solid #d9e0e7}
+table{border-collapse:collapse;margin:12px 0;font-size:13.5px;background:#fff}td,th{border:1px solid #d9e0e7;padding:5px 9px;text-align:left}th{background:#eef2f5}
+.src{color:#5b6876;font-size:12.5px;margin:6px 0}.text{background:#e3f1f6;border-left:4px solid #0a6b8f;padding:10px 14px;border-radius:0 6px 6px 0;line-height:1.6}.text:empty{display:none}
+@media(max-width:760px){body{display:block}nav{width:auto;height:auto;position:static}main{padding:16px}#chart{height:340px}}
+</style></head><body>
+<nav><h1>2022 언론수용자 조사</h1><p>개인용 원자료 58,936명 · 분석 15종</p><div id="menu"></div></nav>
+<main><p class="q" id="q"></p><h2 id="title"></h2><p class="m" id="method"></p>
+<div id="chart"></div><p class="src" id="src"></p><div id="table"></div><p class="text" id="text"></p></main>
+
+<script id="data" type="application/json">{"case01": {"title": "메신저는 쓰지만 뉴스 통로는 아니다", "groups": ["TV", "포털", "메신저", "동영상", "SNS", "종이신문", "라디오"], "use_pct": [88.2, 80.7, 77.3, 65.0, 37.3, 9.7, 9.9], "news_pct": [76.8, 75.1, 12.0, 20.0, 7.5, 9.7, 4.7], "n": 58936, "news_count": {"mean": 2.06, "sd": 1.13, "median": 2.0}, "read_min": {"all": 3.3, "readers": 33.9}, "text": "메신저 이용률은 77.3%지만 메신저로 뉴스를 본 비율은 12.0%에 그친다. 뉴스 통로는 TV(76.8%)와 포털(75.1%)이 중심이다."}, "case02": {"title": "연령에 따른 차이가 가장 큰 뉴스 통로는 포털", "groups": ["20대", "30대", "40대", "50대", "60대", "70세 이상"], "n": [5882, 8637, 9843, 13185, 12324, 9065], "series": {"TV": [46.5, 68.3, 78.3, 86.8, 89.7, 90.8], "포털": [90.5, 91.4, 90.8, 81.3, 61.8, 23.2], "동영상": [23.3, 24.9, 24.9, 21.9, 15.6, 6.1], "메신저": [17.6, 18.8, 15.2, 10.7, 6.0, 1.9], "SNS": [15.9, 13.4, 8.0, 4.8, 1.9, 0.8], "종이신문": [3.5, 8.0, 10.2, 12.4, 13.2, 10.5]}, "test": [{"매체": "포털", "χ²": 17332.4, "df": 5, "p": "<.001", "V": 0.542}, {"매체": "TV", "χ²": 6616.5, "df": 5, "p": "<.001", "V": 0.335}, {"매체": "SNS", "χ²": 2363.2, "df": 5, "p": "<.001", "V": 0.2}, {"매체": "메신저", "χ²": 1968.3, "df": 5, "p": "<.001", "V": 0.183}, {"매체": "동영상", "χ²": 1530.9, "df": 5, "p": "<.001", "V": 0.161}, {"매체": "종이신문", "χ²": 499.8, "df": 5, "p": "<.001", "V": 0.092}], "text": "모든 매체에서 p < .001이지만 크기는 다르다. 포털의 V = 0.542로 연령 차이가 가장 크고, V가 .1 미만인 매체는 실질적 차이가 작다."}, "case03": {"title": "남녀의 언론 신뢰 평가는 거의 같다", "groups": ["남", "여"], "mean": [3.163, 3.196], "sd": [0.947, 0.934], "n": [28156, 30780], "test": {"t": -4.23, "df": 58308.3, "p": "<.001", "d": 0.035, "ci95": [-0.05, -0.02]}, "text": "평균 차이는 0.033점, d = 0.035로 통계적으로 유의하지만 실질적 차이는 미미하다(d < 0.2). 대표본 함정의 예."}, "case04": {"title": "모든 연령대가 TV 뉴스를 동영상 플랫폼보다 더 신뢰", "groups": ["20대", "30대", "40대", "50대", "60대", "70세 이상"], "tv": [3.48, 3.58, 3.62, 3.68, 3.76, 3.76], "video": [2.93, 2.86, 2.85, 2.8, 2.71, 2.53], "gap": [0.55, 0.72, 0.77, 0.88, 1.05, 1.23], "n": 58936, "test": {"t": 202.0, "df": 58935, "p": "<.001", "d": 1.08, "mean_gap": 0.9}, "text": "응답자는 평균적으로 TV 뉴스를 동영상 플랫폼 뉴스보다 0.9점 더 신뢰하며(d = 1.08), 이 격차는 연령대가 높을수록 크다."}, "case05": {"title": "언론 공정성 평가는 정치성향별로 조금씩 다르다", "groups": ["진보", "중도", "보수"], "mean": [3.02, 3.037, 3.141], "lo": [3.005, 3.026, 3.128], "hi": [3.035, 3.047, 3.155], "n": [14066, 27757, 17113], "test": {"F": 93.4, "df1": 2, "df2": 32273.6, "p": "<.001", "eta2": 0.0032}, "text": "집단 차이는 통계적으로 유의하지만 η² = 0.0032로 정치성향이 설명하는 분산은 매우 작다."}, "case06": {"title": "성별과 정치성향의 상호작용은 거의 없다", "groups": ["진보", "중도", "보수"], "series": {"남": [3.272, 3.258, 3.367], "여": [3.301, 3.272, 3.398]}, "n": 58936, "test": [{"효과": "sex", "F": 14.8, "p": "<.001", "eta2p": 0.0003}, {"효과": "ideo3", "F": 153.67, "p": "<.001", "eta2p": 0.0052}, {"효과": "sex:ideo3", "F": 0.96, "p": 0.383, "eta2p": 0.0}], "text": "상호작용 항의 부분 η²가 0.0000로 매우 작다 → 정치성향에 따른 평가 차이는 남녀에서 비슷한 모양(그래프 선이 거의 평행)."}, "case07": {"title": "뉴스 이용량과 언론 신뢰의 관련은 약하다", "vars": ["news_count", "ev_trust", "press_index", "trust_video", "age"], "matrix": [[1.0, -0.03, -0.02, 0.13, -0.21], [-0.03, 1.0, 0.81, 0.22, 0.04], [-0.02, 0.81, 1.0, 0.23, 0.05], [0.13, 0.22, 0.23, 1.0, -0.13], [-0.21, 0.04, 0.05, -0.13, 1.0]], "n": 58936, "pairs": [{"X": "news_count", "Y": "ev_trust", "n": 58936, "r": -0.032, "CI95": [-0.04, -0.02], "p_unc": "<.001"}, {"X": "news_count", "Y": "press_index", "n": 58936, "r": -0.016, "CI95": [-0.02, -0.01], "p_unc": "<.001"}, {"X": "news_count", "Y": "trust_video", "n": 58936, "r": 0.129, "CI95": [0.12, 0.14], "p_unc": "<.001"}, {"X": "news_count", "Y": "age", "n": 58936, "r": -0.211, "CI95": [-0.22, -0.2], "p_unc": "<.001"}, {"X": "ev_trust", "Y": "press_index", "n": 58936, "r": 0.814, "CI95": [0.81, 0.82], "p_unc": "<.001"}, {"X": "ev_trust", "Y": "trust_video", "n": 58936, "r": 0.225, "CI95": [0.22, 0.23], "p_unc": "<.001"}, {"X": "ev_trust", "Y": "age", "n": 58936, "r": 0.038, "CI95": [0.03, 0.05], "p_unc": "<.001"}, {"X": "press_index", "Y": "trust_video", "n": 58936, "r": 0.231, "CI95": [0.22, 0.24], "p_unc": "<.001"}, {"X": "press_index", "Y": "age", "n": 58936, "r": 0.047, "CI95": [0.04, 0.05], "p_unc": "<.001"}, {"X": "trust_video", "Y": "age", "n": 58936, "r": -0.133, "CI95": [-0.14, -0.13], "p_unc": "<.001"}], "text": "뉴스 이용 매체 수와 언론 신뢰 평가의 상관은 r = -0.03로 약하다(.1 약함 · .3 중간 · .5 강함). 상관은 인과가 아니다."}, "case08": {"title": "언론 평가를 설명하는 요인: 계수 플롯", "terms": ["sex[T.여]", "edu[T.대학]", "edu[T.대학원]", "edu[T.중졸 이하]", "ideo3[T.보수]", "ideo3[T.진보]", "zage", "znews", "news_video", "news_paper"], "beta": [0.031, 0.065, -0.113, 0.023, 0.15, 0.037, 0.038, 0.042, -0.234, 0.041], "lo": [0.015, 0.044, -0.227, -0.004, 0.13, 0.017, 0.027, 0.03, -0.261, 0.011], "hi": [0.048, 0.085, 0.002, 0.05, 0.169, 0.058, 0.05, 0.053, -0.208, 0.07], "n": 58936, "r2": 0.013, "text": "모형 전체 설명력은 R² = 0.013로 낮다. 계수는 다른 변수를 통제한 뒤 남는 관련의 크기이며 인과를 뜻하지 않는다."}, "case09": {"title": "60대의 종이신문 열독 오즈는 20대의 약 5.7배", "terms": ["30대", "40대", "50대", "60대", "70세 이상", "여", "대학", "대학원", "중졸 이하", "보수", "진보"], "or": [2.263, 2.979, 4.558, 5.726, 5.803, 0.504, 1.693, 2.898, 0.591, 1.364, 1.08], "lo": [1.934, 2.559, 3.927, 4.905, 4.885, 0.476, 1.581, 2.145, 0.532, 1.28, 1.006], "hi": [2.647, 3.468, 5.29, 6.683, 6.894, 0.534, 1.813, 3.915, 0.655, 1.454, 1.16], "groups": ["20대", "30대", "40대", "50대", "60대", "70세 이상"], "prob": [3.0, 6.5, 8.4, 12.2, 14.8, 14.9], "n": 58936, "test": {"pseudo_r2": 0.048, "LLR_p": "<.001"}, "text": "다른 변수를 통제해도 연령 효과가 남는다. 60대의 열독 오즈는 20대의 5.7배(95% CI 4.9~6.7)다. 다만 의사 R² = 0.048로 설명력은 낮다."}, "case10": {"title": "언론 평가 6문항: 큰 한 요인 안에 '품질'과 '위상' 두 갈래", "items": ["영향력", "자유", "전문성", "정확성", "신뢰", "공정성"], "factors": ["요인1", "요인2"], "loadings": [[-0.04, 0.83], [0.16, 0.61], [0.51, 0.3], [0.79, 0.02], [0.81, 0.01], [0.84, -0.05]], "eigen": [3.63, 0.81, 0.45, 0.42, 0.35, 0.34], "n": 58936, "test": [{"모형": "1요인", "CFI": 0.928, "TLI": 0.88, "RMSEA": 0.148}, {"모형": "2요인", "CFI": 0.971, "TLI": 0.945, "RMSEA": 0.1}], "alpha": {"6문항": 0.868, "위상(영향력·자유·전문)": 0.765, "품질(정확·신뢰·공정)": 0.852}, "text": "고유값 1 이상은 1개로 큰 한 요인이 지배적이다. 2요인 모형이 1요인보다 적합도가 낫지만(CFI 0.928 → 0.971, RMSEA 0.148 → 0.1) RMSEA는 아직 양호 기준(.06)에 못 미친다. 6문항 α = 0.868로 하나의 지수(press_index)로 묶어 쓰는 데는 무리가 없다."}, "case11": {"title": "뉴스 이용 → 언론 신뢰 → 사회참여: 간접 경로는 약하다", "nodes": ["뉴스 이용량", "언론 신뢰", "사회참여"], "edges": [{"from": "뉴스 이용량", "to": "언론 신뢰", "beta": -0.048}, {"from": "언론 신뢰", "to": "사회참여", "beta": -0.015}, {"from": "뉴스 이용량", "to": "사회참여", "beta": 0.205}], "n": 58936, "test": {"CFI": 0.999, "TLI": 0.998, "RMSEA": 0.014, "간접효과": 0.001}, "text": "뉴스 이용량이 많을수록 사회참여가 많고(직접 β = 0.205), 언론 신뢰와의 경로는 둘 다 0에 가깝다(β = -0.048, -0.015). 따라서 언론 신뢰를 거치는 간접효과(0.001)는 사실상 없다. 횡단 자료라 경로는 인과가 아니라 가정한 구조에서의 관련이다."}, "case12": {"title": "동영상 뉴스 이용과 사회참여: 언론 평가를 거치는 간접효과는 미미", "terms": ["a 경로(동영상→언론평가)", "b 경로(언론평가→참여)", "총효과", "직접효과", "간접효과"], "coef": [-0.1409, -0.0138, 0.2175, 0.2168, 0.0006], "lo": [-0.1763, -0.0421, 0.1664, 0.1656, -0.0035], "hi": [-0.1056, 0.0146, 0.2685, 0.2681, 0.0049], "groups": ["진보", "중도", "보수"], "slopes": [-0.256, -0.072, -0.139], "n": 10000, "test": [{"집단": "진보", "간접효과": 0.0069, "하한": -0.0076, "상한": 0.0241}, {"집단": "중도", "간접효과": -0.0012, "하한": -0.0054, "상한": 0.0017}, {"집단": "보수", "간접효과": 0.0055, "하한": -0.001, "상한": 0.0151}], "text": "동영상 뉴스 이용자는 언론 평가가 낮지만(a 경로 -0.1409), 언론 평가와 사회참여의 관련(b 경로 -0.0138)이 없어 간접효과는 0.0006(95% CI가 0 포함)로 성립하지 않는다. 동영상 뉴스 이용과 사회참여의 관련은 대부분 직접효과(0.2168)다. 조절: 동영상 뉴스 이용과 언론 평가의 부적 관련은 진보 집단에서 가장 크다(기울기 -0.256, 중도 -0.072)."}, "case13": {"title": "뉴스 이용의 허브는 TV와 포털", "nodes": [{"name": "TV", "users": 47527, "centrality": 0.631, "community": 0}, {"name": "포털", "users": 41831, "centrality": 0.637, "community": 0}, {"name": "동영상", "users": 10887, "centrality": 0.319, "community": 0}, {"name": "메신저", "users": 6358, "centrality": 0.203, "community": 0}, {"name": "SNS", "users": 3769, "centrality": 0.129, "community": 0}, {"name": "종이신문", "users": 6000, "centrality": 0.167, "community": 0}, {"name": "라디오", "users": 2946, "centrality": 0.089, "community": 0}], "edges": [{"a": "TV", "b": "포털", "weight": 33152}, {"a": "포털", "b": "동영상", "weight": 10198}, {"a": "TV", "b": "동영상", "weight": 9172}, {"a": "포털", "b": "메신저", "weight": 6223}, {"a": "TV", "b": "종이신문", "weight": 5401}, {"a": "TV", "b": "메신저", "weight": 5179}, {"a": "포털", "b": "종이신문", "weight": 4448}, {"a": "포털", "b": "SNS", "weight": 3706}, {"a": "TV", "b": "SNS", "weight": 2925}, {"a": "동영상", "b": "메신저", "weight": 2717}, {"a": "TV", "b": "라디오", "weight": 2652}, {"a": "포털", "b": "라디오", "weight": 2417}, {"a": "메신저", "b": "SNS", "weight": 2136}, {"a": "동영상", "b": "SNS", "weight": 2044}, {"a": "동영상", "b": "종이신문", "weight": 1432}, {"a": "동영상", "b": "라디오", "weight": 945}, {"a": "메신저", "b": "종이신문", "weight": 943}, {"a": "SNS", "b": "종이신문", "weight": 606}, {"a": "종이신문", "b": "라디오", "weight": 565}, {"a": "메신저", "b": "라디오", "weight": 512}, {"a": "SNS", "b": "라디오", "weight": 321}], "n": 58936, "test": [{"매체": "포털", "이용자 수": 41831, "고유벡터 중심성": 0.637, "커뮤니티": 0}, {"매체": "TV", "이용자 수": 47527, "고유벡터 중심성": 0.631, "커뮤니티": 0}, {"매체": "동영상", "이용자 수": 10887, "고유벡터 중심성": 0.319, "커뮤니티": 0}, {"매체": "메신저", "이용자 수": 6358, "고유벡터 중심성": 0.203, "커뮤니티": 0}, {"매체": "종이신문", "이용자 수": 6000, "고유벡터 중심성": 0.167, "커뮤니티": 0}, {"매체": "SNS", "이용자 수": 3769, "고유벡터 중심성": 0.129, "커뮤니티": 0}, {"매체": "라디오", "이용자 수": 2946, "고유벡터 중심성": 0.089, "커뮤니티": 0}], "text": "TV와 포털이 가장 많은 사람을 함께 묶는 허브다(TV–포털 동시이용 33,152명). 모든 매체가 하나의 커뮤니티로 묶인다(TV·포털을 중심으로 한 단일 구조). 종이신문·라디오·SNS처럼 이용자가 적은 매체는 주변부에 놓인다."}, "case14": {"title": "뉴스 이용자는 4가지 유형", "types": ["TV형", "TV+포털+동영상형", "TV+포털형", "포털형"], "media": ["TV", "포털", "동영상", "메신저", "SNS", "종이신문", "라디오"], "profile": [[100.0, 0.0, 4.0, 0.6, 0.2, 9.7, 3.2], [84.0, 99.6, 100.0, 26.5, 19.9, 13.2, 8.8], [100.0, 100.0, 0.0, 11.3, 5.0, 11.3, 5.5], [0.0, 72.1, 0.8, 8.0, 4.8, 5.0, 2.3]], "size": [14337, 10238, 24586, 9775], "age": [66.82, 47.14, 50.0, 42.74], "n": 58936, "test": [{"유형": "TV형", "n": 14337, "비율(%)": 24.3, "평균 나이": 66.82, "언론 평가": 3.41}, {"유형": "TV+포털+동영상형", "n": 10238, "비율(%)": 17.4, "평균 나이": 47.14, "언론 평가": 3.2}, {"유형": "TV+포털형", "n": 24586, "비율(%)": 41.7, "평균 나이": 50.0, "언론 평가": 3.33}, {"유형": "포털형", "n": 9775, "비율(%)": 16.6, "평균 나이": 42.74, "언론 평가": 3.2}], "silhouette": {"2": 0.386, "3": 0.469, "4": 0.543, "5": 0.573, "6": 0.618}, "ari_hclust": 0.634, "text": "유형 이름은 이용률 50% 이상 매체로 붙였다. 유형별로 평균 나이 차이가 뚜렷해(최소 42.74세, 최대 66.82세) 사례 02의 연령 차이와 이어진다. 이분 변수 군집이라 실루엣 값만으로 k를 정하지 말고 해석 가능성을 함께 본다."}, "case15": {"title": "뉴스 이용행태만으로 언론 신뢰를 예측하기는 어렵다", "features": ["news_msg", "edu_대학", "ideo3_진보", "sex_여", "news_portal", "news_tv", "news_count", "ideo3_중도", "news_video", "age"], "importance": [0.025, 0.034, 0.035, 0.038, 0.049, 0.054, 0.074, 0.096, 0.106, 0.42], "n": 58936, "test": [{"모형": "Random Forest", "정확도": 0.62, "F1": 0.096, "ROC-AUC": 0.575, "기준선 정확도": 0.62}, {"모형": "선형 SVM", "정확도": 0.546, "F1": 0.492, "ROC-AUC": 0.571, "기준선 정확도": 0.62}], "high_trust_pct": 38.0, "text": "기준선(모두 '낮은 신뢰'로 찍기) 정확도가 0.62인데 두 모형의 ROC-AUC는 0.575·0.571에 그친다. Random Forest 정확도는 기준선과 같고 F1은 0.096에 불과하다. 뉴스 이용행태와 인구 특성만으로는 언론 신뢰를 잘 예측하지 못한다. 예측 성능(이 사례)과 관계 설명(사례 08 회귀)은 서로 다른 목표다."}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js"></script>
+<script>
+const res = JSON.parse(document.getElementById("data").textContent);
+const chart = echarts.init(document.getElementById("chart"));
+const C = "#0a6b8f";
+const INFO = {   // [메뉴 이름, 연구질문, 방법, 그룹]
+  case01: ["01 뉴스 이용 매체", "사람들은 어떤 매체로 뉴스를 이용하는가?", "기술통계 · 가중 비율", "기술·비교"],
+  case02: ["02 연령대별 뉴스 매체", "연령대별 뉴스 이용 매체는 다른가?", "교차분석 · χ² · Cramér's V", "기술·비교"],
+  case03: ["03 성별 언론 신뢰", "남녀의 언론 신뢰도는 차이가 있는가?", "Welch t-test · Cohen's d", "기술·비교"],
+  case04: ["04 TV vs 동영상 신뢰", "같은 사람의 TV와 동영상 플랫폼 뉴스 신뢰도는 다른가?", "대응표본 t-test", "기술·비교"],
+  case05: ["05 정치성향별 공정성", "정치성향에 따라 언론 공정성 평가는 다른가?", "Welch ANOVA · Games-Howell · η²", "기술·비교"],
+  case06: ["06 성별×정치성향", "성별과 정치성향은 언론 평가에 상호작용하는가?", "이원분산분석 · 부분 η²", "기술·비교"],
+  case07: ["07 상관행렬", "뉴스 이용량과 언론 신뢰도는 관련이 있는가?", "Pearson·Spearman 상관", "관계·모형"],
+  case08: ["08 다중회귀", "언론 평가에 관련된 요인은 무엇인가?", "OLS · 표준화 β · 95% CI", "관계·모형"],
+  case09: ["09 로지스틱 회귀", "누가 종이신문을 읽을 가능성이 높은가?", "로지스틱 회귀 · 오즈비(로그 축)", "관계·모형"],
+  case10: ["10 요인분석", "언론 평가 문항들은 어떤 잠재요인으로 구성되는가?", "EFA → CFA · Cronbach α", "구조"],
+  case11: ["11 구조방정식", "언론 신뢰는 뉴스 이용과 사회참여를 어떻게 연결하는가?", "SEM · 표준화 경로계수", "구조"],
+  case12: ["12 매개·조절", "동영상 뉴스 이용의 효과는 매개되거나 정치성향에 따라 달라지는가?", "PROCESS 4·1·7 방식 · 부트스트랩 CI", "구조"],
+  case13: ["13 네트워크", "뉴스 이용 매체들은 어떤 관계망을 형성하는가?", "동시이용 네트워크 · 고유벡터 중심성", "유형·예측"],
+  case14: ["14 군집분석", "뉴스 이용자들은 몇 가지 유형으로 구분되는가?", "K-means · 계층적 군집", "유형·예측"],
+  case15: ["15 머신러닝", "뉴스 이용행태로 언론 신뢰 수준을 예측할 수 있는가?", "Random Forest · 선형 SVM", "유형·예측"],
+};
+const bars = (cats, series, unit = "") => ({tooltip:{trigger:"axis"}, legend:{top:0}, grid:{top:40, left:50, right:20, bottom:30},
+  xAxis:{type:"category", data:cats}, yAxis:{type:"value", name:unit},
+  series:Object.entries(series).map(([name, data]) => ({name, type:"bar", data}))});
+const lines = (cats, series, y = {}) => ({...bars(cats, series), yAxis:{type:"value", ...y},
+  series:Object.entries(series).map(([name, data]) => ({name, type:"line", symbolSize:9, data}))});
+// 점 + 신뢰구간: horizontal이면 범주가 세로축, axis로 값 축 설정(범위 고정·로그 축)
+const dots = (cats, mean, lo, hi, horizontal = false, axis = {scale:true}, ref = null) => {
+  const cat = {type:"category", data:cats}, val = {type:"value", ...axis};
+  const pt = (i, v) => horizontal ? [v, i] : [i, v];
+  const s = [{type:"custom", renderItem:(p, api) => { const a = api.coord(pt(api.value(0), api.value(1))), b = api.coord(pt(api.value(0), api.value(2)));
+      return {type:"line", shape:{x1:a[0], y1:a[1], x2:b[0], y2:b[1]}, style:{stroke:C, lineWidth:2}}; },
+     data:cats.map((_, i) => [i, lo[i], hi[i]]), encode:{x:horizontal ? [1, 2] : 0, y:horizontal ? 0 : [1, 2]}, silent:true},
+    {type:"scatter", symbolSize:11, itemStyle:{color:C}, data:cats.map((_, i) => pt(i, mean[i])),
+     tooltip:{formatter:p => `${cats[p.dataIndex]}: ${mean[p.dataIndex]} [${lo[p.dataIndex]}, ${hi[p.dataIndex]}]`}}];
+  if (ref !== null) s[1].markLine = {silent:true, symbol:"none", lineStyle:{color:"#b4530a", type:"dashed"}, data:[horizontal ? {xAxis:ref} : {yAxis:ref}], label:{show:false}};
+  return {tooltip:{trigger:"item"}, grid:{left:20, right:30, top:20, bottom:30, containLabel:true},
+    xAxis:horizontal ? val : cat, yAxis:horizontal ? {...cat, inverse:true} : val, series:s};
+};
+const heat = (xs, ys, m, min, max) => ({tooltip:{}, grid:{left:90, bottom:80, top:10, right:20},
+  xAxis:{type:"category", data:xs}, yAxis:{type:"category", data:ys},
+  visualMap:{min, max, calculable:true, orient:"horizontal", left:"center", bottom:0, inRange:{color:["#b4530a", "#ffffff", C]}},
+  series:[{type:"heatmap", label:{show:true}, data:m.flatMap((row, i) => row.map((v, j) => [j, i, v]))}]});
+const ci = c => c.mean.map((m, i) => 1.96 * c.sd[i] / Math.sqrt(c.n[i]));
+const OPT = {
+  case01: c => bars(c.groups, {"매체 이용률":c.use_pct, "뉴스 이용률":c.news_pct}, "%"),
+  case02: c => lines(c.groups, c.series, {name:"%"}),
+  case03: c => dots(c.groups, c.mean, c.mean.map((m, i) => +(m - ci(c)[i]).toFixed(3)), c.mean.map((m, i) => +(m + ci(c)[i]).toFixed(3)), false, {min:1, max:5}),
+  case04: c => bars(c.groups, {"TV":c.tv, "동영상 플랫폼":c.video}),
+  case05: c => dots(c.groups, c.mean, c.lo, c.hi, false, {min:1, max:5}),
+  case06: c => lines(c.groups, c.series, {min:1, max:5}),
+  case07: c => heat(c.vars, c.vars, c.matrix, -1, 1),
+  case08: c => dots(c.terms, c.beta, c.lo, c.hi, true, {scale:true}, 0),
+  case09: c => dots(c.terms, c.or, c.lo, c.hi, true, {type:"log", min:0.4, max:8}, 1),
+  case10: c => heat(c.factors, c.items, c.loadings, -1, 1),
+  case11: c => { const pos = {"뉴스 이용량":[0, 200], "언론 신뢰":[300, 60], "사회참여":[600, 200]};
+    return {series:[{type:"graph", layout:"none", symbolSize:90, roam:false, edgeSymbol:["none", "arrow"], edgeSymbolSize:12,
+      label:{show:true, color:"#fff", fontSize:14}, itemStyle:{color:C},
+      data:c.nodes.map(n => ({name:n, x:pos[n][0], y:pos[n][1], itemStyle:n === "언론 신뢰" ? {color:"#5b6876"} : {}})),
+      links:c.edges.map(e => ({source:e.from, target:e.to, label:{show:true, formatter:`β = ${e.beta}`, fontSize:14},
+        lineStyle:{width:1 + Math.abs(e.beta) * 25, color:e.beta < 0 ? "#b4530a" : C}}))}]}; },
+  case12: c => dots(c.terms, c.coef, c.lo, c.hi, true, {scale:true}, 0),
+  case13: c => { const mx = Math.max(...c.edges.map(e => e.weight)), mu = Math.max(...c.nodes.map(n => n.users));
+    return {tooltip:{}, series:[{type:"graph", layout:"circular", circular:{rotateLabel:false}, roam:true,
+      label:{show:true, position:"right", fontSize:14},
+      data:c.nodes.map(n => ({name:n.name, value:n.users, symbolSize:20 + 60 * Math.sqrt(n.users / mu), itemStyle:{color:C},
+        tooltip:{formatter:`${n.name}<br>뉴스 이용자 ${n.users.toLocaleString()}명<br>중심성 ${n.centrality}`}})),
+      links:c.edges.map(e => ({source:e.a, target:e.b, value:e.weight, lineStyle:{width:0.5 + 14 * e.weight / mx, color:"#9fb2c1", opacity:0.8}}))}]}; },
+  case14: c => ({tooltip:{}, legend:{top:0}, radar:{indicator:c.media.map(m => ({name:m, max:100})), radius:"62%", center:["50%", "56%"]},
+    series:[{type:"radar", data:c.types.map((t, i) => ({name:`${t} (${c.size[i].toLocaleString()}명)`, value:c.profile[i]}))}]}),
+  case15: c => ({tooltip:{}, grid:{left:20, right:50, top:10, bottom:30, containLabel:true}, xAxis:{type:"value", name:"중요도"},
+    yAxis:{type:"category", data:c.features}, series:[{type:"bar", data:c.importance, itemStyle:{color:C}}]}),
+};
+const cell = v => v === null || v === undefined ? "표본 부족" : typeof v === "object" ? JSON.stringify(v) : v;
+const table = t => !t ? "" : Array.isArray(t)
+  ? "<table><tr>" + Object.keys(t[0]).map(k => `<th>${k}</th>`).join("") + "</tr>" + t.map(r => "<tr>" + Object.values(r).map(v => `<td>${cell(v)}</td>`).join("") + "</tr>").join("") + "</table>"
+  : table([t]);
+const keys = Object.keys(res).filter(k => k.startsWith("case")).sort();
+function show(key) {
+  const c = res[key], [, q, method] = INFO[key] || [key, "", ""];
+  document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.dataset.k === key));
+  document.getElementById("q").textContent = `사례 ${key.slice(4)} · ${q}`;
+  document.getElementById("title").textContent = c.title;
+  document.getElementById("method").textContent = `방법: ${method}`;
+  const n = Array.isArray(c.n) ? c.n.reduce((a, b) => a + b) : c.n;
+  document.getElementById("src").textContent = `출처: 한국언론진흥재단 2022 언론수용자 조사(개인용) 원자료를 가공한 집계 결과, 분석 n = ${n.toLocaleString()}`;
+  document.getElementById("table").innerHTML = table(c.test || c.pairs);
+  document.getElementById("text").textContent = c.text || "";
+  chart.setOption(OPT[key](c), true);
+  history.replaceState(null, "", "#" + key);
+}
+let group = "";
+keys.forEach(k => {
+  const [name, , , g] = INFO[k] || [k, "", "", ""];
+  if (g !== group) { group = g; const h = document.createElement("div"); h.className = "g"; h.textContent = g; document.getElementById("menu").appendChild(h); }
+  const a = document.createElement("a"); a.dataset.k = k; a.textContent = name; a.onclick = () => show(k);
+  document.getElementById("menu").appendChild(a);
+});
+show(keys.includes(location.hash.slice(1)) ? location.hash.slice(1) : keys[0]);
+addEventListener("resize", () => chart.resize());
+</script></body></html>
